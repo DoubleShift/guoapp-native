@@ -1,0 +1,87 @@
+{
+  "format": 1,
+  "generated": "2026-12-09",
+  "source": "guoapp-modules/index (public) — non-adult modules only",
+  "modules": [
+    {
+      "id": "ikanbot",
+      "name": "爱看机器人",
+      "version": "1.0.5",
+      "description": "全网聚合搜索式影视源，多线路可切换",
+      "api": 1,
+      "adult": false,
+      "repo": "guoapp-modules/ikanbot",
+      "tag": "v1.0.5",
+      "hosts": ["ikanbot.com", "www.ikanbot.com", "www1.ikanbot.com"],
+      "capabilities": ["search"],
+      "sha256": {
+        "manifest.json": "ee4cc7ed52548bbfebaf8bb85871776ce665a645c7dedef1d0c93af01667bdaa",
+        "main.js": "9d886e67b1e36ed0911b9b701292fe578d6de505fe2f0e4ac8bd6d5abc950767"
+      }
+    },
+    {
+      "id": "sorani",
+      "name": "青空",
+      "version": "1.0.2",
+      "description": "番剧 · 剧场动画 · 特摄",
+      "api": 1,
+      "adult": false,
+      "repo": "guoapp-modules/sorani",
+      "tag": "v1.0.2",
+      "hosts": ["api.sorani.cc"],
+      "capabilities": ["search", "account"],
+      "sha256": {
+        "manifest.json": "819479010feb90051c5b1904113c1eb538c242653e0ad2d9e12f975d48f7cdce",
+        "main.js": "bf3ec8646db2b1d8c3bc9cc1ac774dc530018401a6d60b979b6c92219c79cb50"
+      }
+    },
+    {
+      "id": "guipian",
+      "name": "鬼片",
+      "version": "1.0.1",
+      "description": "鬼片 · 电视剧 · 动漫",
+      "api": 1,
+      "adult": false,
+      "repo": "guoapp-modules/guipian",
+      "tag": "v1.0.1",
+      "hosts": ["guipianwu.com", "www.guipianwu.com"],
+      "capabilities": ["search"],
+      "sha256": {
+        "manifest.json": "bbfd41262474a930e7317347555fc9e97beb0672de8ff0bcff74374c3ce25098",
+        "main.js": "63c43a0c808b915ea55952c3d4f6c6d9f2ed27155ae0486c2030edb80ffc1099"
+      }
+    },
+    {
+      "id": "hanxiaoquan",
+      "name": "韩小圈",
+      "version": "1.0.1",
+      "description": "韩剧 · 韩国电影 · 综艺动漫",
+      "api": 1,
+      "adult": false,
+      "repo": "guoapp-modules/hanxiaoquan",
+      "tag": "v1.0.1",
+      "hosts": ["www.jennyhow.com", "jennyhow.com"],
+      "capabilities": ["search"],
+      "sha256": {
+        "manifest.json": "0e4df821ae106434135d9697fe6f6bf26e4cc4b0f8f51811250f2ef850bf5d62",
+        "main.js": "fb5237db127315994456dac11bd392867cf3d24beab2cfc17f1d0b6cc2be6f05"
+      }
+    },
+    {
+      "id": "taiquan",
+      "name": "泰圈",
+      "version": "1.0.0",
+      "description": "泰剧 · 泰影 · 华语 · 短剧",
+      "api": 2,
+      "adult": false,
+      "repo": "guoapp-modules/taiquan",
+      "tag": "v1.0.0",
+      "hosts": ["qbfbf.zshtys888.com", "rgxbm.xiaoxiangkj.com"],
+      "capabilities": ["search"],
+      "sha256": {
+        "manifest.json": "13c9b01f5ef990764164ba8d579f5b52e8af6ff34dcaf635b3ac75c68a2fc081",
+        "main.js": "2774ae356e9cf8b0b561fe07ad501a3c898c6b9f56b1022574d0d2e18b8d3b13"
+      }
+    }
+  ]
+}
