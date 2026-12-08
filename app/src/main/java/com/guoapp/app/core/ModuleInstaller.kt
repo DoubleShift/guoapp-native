@@ -75,7 +75,6 @@ object ModuleInstaller {
 
     private fun buildZip(manifest: ByteArray, main: ByteArray): ByteArray {
         val bos = java.io.ByteArrayOutputStream()
-        ZipInputStream(bos) // placeholder to satisfy compiler; real build below
         val zos = java.util.zip.ZipOutputStream(bos)
         zos.putNextEntry(java.util.zip.ZipEntry("manifest.json")); zos.write(manifest); zos.closeEntry()
         zos.putNextEntry(java.util.zip.ZipEntry("main.js")); zos.write(main); zos.closeEntry()

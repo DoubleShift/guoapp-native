@@ -13,12 +13,15 @@ object NativeCore {
     private var loaded = false
 
     fun ensureLoaded(): Boolean = synchronized(this) {
-        if (loaded) return true
-        return try {
-            System.loadLibrary("duanju_core")
-            loaded = true
-        } catch (t: Throwable) {
-            false
+        if (loaded) {
+            true
+        } else {
+            try {
+                System.loadLibrary("duanju_core")
+                loaded = true
+            } catch (t: Throwable) {
+                false
+            }
         }
     }
 
