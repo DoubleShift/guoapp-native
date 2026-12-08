@@ -1,4 +1,4 @@
-package com.guoapp.native.ui
+package com.guoapp.app.ui
 
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.dynamicDarkColorScheme

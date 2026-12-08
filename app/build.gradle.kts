@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.guoapp.native"
+    namespace = "com.guoapp.app"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.guoapp.native"
+        applicationId = "com.guoapp.app"
         minSdk = 24
         targetSdk = 34
         versionCode = 1
